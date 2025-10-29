@@ -1,0 +1,88 @@
+.root {
+    -fx-background-color: #1A3E31;
+    -fx-font-family: 'Segoe UI', 'Arial', sans-serif;
+    -fx-font-size: 16px;
+}
+.label {
+    -fx-text-fill: #E0FFE0;
+}
+.button {
+    -fx-background-color: #318266;
+    -fx-text-fill: #E0FFE0;
+    -fx-background-radius: 8;
+    -fx-font-size: 16px;
+    -fx-font-weight: semi-bold;
+    -fx-padding: 10 22;
+    -fx-effect: dropshadow(gaussian, #235A4D, 2, 0, 0, 2);
+    -fx-border-radius: 8;
+    -fx-border-color: #6A9E88;
+    -fx-border-width: 1;
+}
+.button:hover {
+    -fx-background-color: #4CAF89;
+}
+.text-field, .password-field, .combo-box, .spinner {
+    -fx-background-color: #235A4D;
+    -fx-text-fill: #E0FFE0;
+    -fx-prompt-text-fill: #9AC8B4;
+    -fx-border-color: #6A9E88;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+.scroll-pane {
+    -fx-background: #1A3E31;
+}
+.vbox, .hbox, .border-pane {
+    -fx-background-color: transparent;
+}
+.date-picker {
+    -fx-background-color: #235A4D;
+    -fx-text-fill: #E0FFE0;
+}
+.event-card, .stat-card {
+    -fx-background-color: #235A4D;
+    -fx-border-color: #6A9E88;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 15;
+    -fx-effect: dropshadow(gaussian, #235A4D, 2, 0, 0, 2);
+}
+.dialog-pane.custom-alert {
+    -fx-background-color: #235A4D;
+}
+
+.dialog-pane.custom-alert .dialog-pane-content {
+    -fx-background-color: #235A4D;
+}
+
+.dialog-pane.custom-alert .header-panel {
+    -fx-background-color: #235A4D;
+}
+
+.dialog-pane.custom-alert .label {
+    -fx-text-fill: #E0FFE0;
+}
+
+.dialog-pane.custom-alert .button {
+    -fx-background-color: #318266;
+    -fx-text-fill: #E0FFE0;
+    -fx-border-color: #6A9E88;
+    -fx-border-width: 1;
+}
+
+.dialog-pane.custom-alert .button:hover {
+    -fx-background-color: #4CAF89;
+}
+.stat-card {
+    -fx-background-color: linear-gradient(to bottom, #235A4D 85%, #2B6D5E 100%);
+    -fx-border-color: #6A9E88;
+    -fx-border-radius: 16;
+    -fx-background-radius: 16;
+    -fx-padding: 18;
+    -fx-effect: dropshadow(gaussian, #152E25, 6, 0, 0, 2);
+    -fx-spacing: 8;
+}
+.stat-card .label {
+    -fx-font-size: 16px;
+    -fx-font-weight: normal;
+}
